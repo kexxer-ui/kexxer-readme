@@ -27,6 +27,8 @@ standards.
 
 ### Shared Configuration
 
+- Follow the [synchronization guide](docs/configuration-synchronization.md) to
+  audit or update the six standards in another repository.
 - Omit settings that match tool defaults unless the project needs to enforce
   those values.
 - VS Code settings cannot import a shared settings file. We sync both VS Code
