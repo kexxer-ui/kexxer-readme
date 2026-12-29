@@ -44,6 +44,15 @@ standards.
 - `proseWrap: always` makes Prettier insert line breaks in Markdown prose to fit
   the configured print width.
 
+### Prettier Exclusions
+
+- [`.prettierignore`](.prettierignore) defines the shared exclusions. The
+  `/LICENSE` pattern preserves the root license file as written.
+- Put repository-specific patterns and comments below `# custom settings`. Keep
+  the marker on its own line.
+- When updating, replace only the lines above the marker. For existing files
+  without a marker, keep local patterns below it in their original order.
+
 ### Pre-commit Checks
 
 - [package.json](package.json) and the [Husky hook](.husky/pre-commit) define
@@ -59,7 +68,8 @@ standards.
 ### Custom Settings
 
 - Mark each custom property on its own line after the value and any trailing
-  comma. Use `// custom setting` in VS Code and `# custom setting` in Prettier.
+  comma. Use `// custom setting` in VS Code and `# custom setting` in
+  `.prettierrc.yaml`.
 - Optionally append `: <description>` to either marker.
 - When updating, preserve the destination’s marked settings and comments. Skip
   custom settings from the source and sync the rest.
