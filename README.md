@@ -53,6 +53,15 @@ standards.
 - When updating, replace only the lines above the marker. For existing files
   without a marker, keep local patterns below it in their original order.
 
+### Git Exclusions
+
+- [`.gitignore`](.gitignore) excludes macOS `.DS_Store` files at any depth and
+  the root `node_modules` directory.
+- Put repository-specific patterns and comments below `# custom settings` on
+  separate lines. Keep language-specific build and editor rules there.
+- Update only the lines above the marker. When adopting the standard, preserve
+  local rules in their original order and verify any exceptions.
+
 ### Pre-commit Checks
 
 - [package.json](package.json) and the [Husky hook](.husky/pre-commit) define

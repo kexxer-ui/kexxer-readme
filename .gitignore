@@ -1,1 +1,6 @@
+# kexxer gitignore version: 0.1.0
+# Keep repository-specific patterns below the marker when updating.
+.DS_Store
 /node_modules/
+
+# custom settings
