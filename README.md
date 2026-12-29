@@ -100,8 +100,8 @@ standards.
 
 - For npm projects with `"prepare": "husky"`, install development tools in the
   build stage. Omitting them can leave `prepare` without the Husky executable.
-- Run `HUSKY=0 npm ci --include=dev` to skip Git hook setup in Docker. Run any
-  required build steps, then `npm prune --omit=dev`.
+- Run `HUSKY=0 npm ci` to skip Git hook setup in Docker. Run any required build
+  steps, then `npm prune --omit=dev`.
 - Copy the pruned `node_modules` and required application files into the runtime
   stage. Verify the final image starts without development dependencies.
 
