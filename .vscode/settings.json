@@ -1,12 +1,15 @@
-// kexxer vscode settings version: 0.3.0
-// To keep a repository-specific setting during updates, end its line with
-// either "// custom setting" or "// custom setting: <description>".
-// Place the marker after the comma if the setting has one.
+// kexxer vscode settings version: 0.3.1
+// VS Code reads this file as JSONC, so comments are allowed.
+// To preserve custom settings during updates, mark each property separately.
+// On the same line, after the value and any trailing comma, add
+// "// custom setting" or "// custom setting: <description>".
 {
+  "[shellscript]": {
+    // shfmt defaults to tabs, and <<- heredocs strip leading tabs only.
+    "editor.insertSpaces": false
+  },
   "[swift]": {
-    "editor.defaultFormatter": "swiftlang.swift-vscode",
-    "editor.formatOnSave": true,
-    "editor.insertSpaces": true
+    "editor.defaultFormatter": "swiftlang.swift-vscode"
   },
   "cSpell.words": ["Kexxer"], // custom setting: repository spelling
   "editor.defaultFormatter": "esbenp.prettier-vscode",

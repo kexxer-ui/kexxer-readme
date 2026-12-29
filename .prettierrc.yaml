@@ -1,3 +1,6 @@
-# wovozuno prettier config version: 0.1.0
+# kexxer prettier config version: 0.2.0
+# To preserve custom settings during updates, mark each property separately.
+# On the same line, after the value, add "# custom setting" or
+# "# custom setting: <description>".
 $schema: https://json.schemastore.org/prettierrc
 proseWrap: always
