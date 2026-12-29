@@ -1,11 +1,12 @@
 {
   "description": "Simple public guidance for concise repository README files.",
   "devDependencies": {
-    "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "prettier": "^3.8.1"
+    "husky": "^9",
+    "lint-staged": "^17",
+    "prettier": "^3"
   },
   "kexxer-readme": {
+    "package-json-configuration-version": "0.1.0",
     "pre-commit-configuration-version": "0.1.0"
   },
   "lint-staged": {

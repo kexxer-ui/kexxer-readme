@@ -62,6 +62,17 @@ standards.
 - Update only the lines above the marker. When adopting the standard, preserve
   local rules in their original order and verify any exceptions.
 
+### Package Configuration
+
+- Alphabetize [package.json](package.json) keys, including nested keys, unless
+  order affects behavior. Record the standard’s version under
+  `kexxer-readme.package-json-configuration-version`.
+- Keep scripts only when a workflow requires them. Document standalone commands
+  such as `npx prettier --check .` directly.
+- Prefer major-only caret ranges such as `^3` for development dependencies.
+  Specify a minimum version when needed. Keep exact resolutions in
+  `package-lock.json`.
+
 ### Pre-commit Checks
 
 - [package.json](package.json) and the [Husky hook](.husky/pre-commit) define
