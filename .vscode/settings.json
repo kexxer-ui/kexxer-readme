@@ -1,29 +1,19 @@
+// kexxer vscode settings version: 0.3.0
+// To keep a repository-specific setting during updates, end its line with
+// either "// custom setting" or "// custom setting: <description>".
+// Place the marker after the comma if the setting has one.
 {
-  "[css]": {
-    "editor.tabSize": 2
+  "[swift]": {
+    "editor.defaultFormatter": "swiftlang.swift-vscode",
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true
   },
-  "[html]": {
-    "editor.tabSize": 2
-  },
-  "[javascript]": {
-    "editor.tabSize": 2
-  },
-  "[json]": {
-    "editor.tabSize": 2
-  },
-  "[jsonc]": {
-    "editor.tabSize": 2
-  },
-  "[typescript]": {
-    "editor.tabSize": 2
-  },
-  "[markdown]": {
-    "editor.tabSize": 2
-  },
-  "cSpell.words": ["Kexxer"],
+  "cSpell.words": ["Kexxer"], // custom setting: repository spelling
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.detectIndentation": false,
   "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
   "files.eol": "\n",
   "window.title": "${folderName} --- ${activeRepositoryBranchName}"
 }
