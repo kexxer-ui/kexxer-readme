@@ -8,7 +8,7 @@ Guidance version: 0.4.0
 
 `kexxer-readme` defines a lightweight convention for concise repository README
 files maintained collaboratively by people and AI agents. It also provides
-shared VS Code and Prettier settings.
+shared VS Code and Prettier settings and recommends coding standards.
 
 ## Developer Notes
 
@@ -18,6 +18,11 @@ shared VS Code and Prettier settings.
   authoritative format and synchronization rules.
 - Repository READMEs link to the guidance and record the version they follow
   instead of embedding its rules.
+
+### Coding Standards
+
+- [Coding Standards](docs/coding-standards.md) recommends JavaScript conventions
+  for organizing modules, writing functions, and documenting their behavior.
 
 ### Shared Configuration
 
