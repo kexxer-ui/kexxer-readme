@@ -8,7 +8,8 @@ Guidance version: 0.4.0
 
 `kexxer-readme` defines a lightweight convention for concise repository README
 files maintained collaboratively by people and AI agents. It also provides
-shared VS Code and Prettier settings and recommends coding standards.
+shared VS Code, Prettier, and pre-commit settings and recommends coding
+standards.
 
 ## Developer Notes
 
@@ -42,6 +43,18 @@ shared VS Code and Prettier settings and recommends coding standards.
   settings.
 - `proseWrap: always` makes Prettier insert line breaks in Markdown prose to fit
   the configured print width.
+
+### Pre-commit Checks
+
+- [package.json](package.json) and the [Husky hook](.husky/pre-commit) define
+  the shared pre-commit configuration.
+- Run `npm run check:format` to check staged files without rewriting them.
+  Prettier checks supported file types listed in `lint-staged`. Swift files
+  require Xcode’s `xcrun swift-format`.
+- When adopting or updating the checks, preserve existing project checks. Verify
+  the hook before copying `pre-commit-configuration-version` under
+  `kexxer-readme` in `package.json`. This version is independent of the package
+  release.
 
 ### Custom Settings
 
