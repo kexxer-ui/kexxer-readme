@@ -1,5 +1,8 @@
-# kexxer prettier ignore version: 0.1.0
+# kexxer prettier ignore version: 0.2.0
 # Keep repository-specific patterns below the marker when updating.
 /LICENSE
+
+# Helm templates contain Go expressions that Prettier cannot parse as YAML.
+charts/**/templates/
 
 # custom settings

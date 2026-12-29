@@ -55,6 +55,15 @@ standards.
 - When updating, replace only the lines above the marker. For existing files
   without a marker, keep local patterns below it in their original order.
 
+### Helm Charts
+
+- Put new charts in `charts/<chart-name>/` at the repository root. Keep
+  `Chart.yaml`, `values.yaml`, and `templates/` together there.
+- The shared `charts/**/templates/` exclusion skips Go templates while Prettier
+  still checks ordinary chart YAML.
+- For an existing layout elsewhere, add a local exclusion for its template
+  directories. Check deployment references before moving charts.
+
 ### Git Exclusions
 
 - [`.gitignore`](.gitignore) excludes macOS `.DS_Store` files at any depth and
@@ -86,6 +95,15 @@ standards.
   the hook before copying `pre-commit-configuration-version` under
   `kexxer-readme` in `package.json`. This version is independent of the package
   release.
+
+### Production Docker Builds
+
+- For npm projects with `"prepare": "husky"`, install development tools in the
+  build stage. Omitting them can leave `prepare` without the Husky executable.
+- Run `HUSKY=0 npm ci --include=dev` to skip Git hook setup in Docker. Run any
+  required build steps, then `npm prune --omit=dev`.
+- Copy the pruned `node_modules` and required application files into the runtime
+  stage. Verify the final image starts without development dependencies.
 
 ### Custom Settings
 

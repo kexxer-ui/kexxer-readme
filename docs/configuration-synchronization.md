@@ -74,12 +74,15 @@ negated patterns. Omit the source's local section.
 For a first adoption, keep local rules below the marker in their original order.
 Reuse an existing shared rule when doing so preserves its effect. Check
 exceptions before moving or removing duplicates. For example, a local Prettier
-ignore file containing these three paths becomes:
+ignore file containing only the license and two archive paths becomes:
 
 ```gitignore
-# kexxer prettier ignore version: 0.1.0
+# kexxer prettier ignore version: 0.2.0
 # Keep repository-specific patterns below the marker when updating.
 /LICENSE
+
+# Helm templates contain Go expressions that Prettier cannot parse as YAML.
+charts/**/templates/
 
 # custom settings
 /daily-archive/
@@ -87,6 +90,10 @@ ignore file containing these three paths becomes:
 ```
 
 The example illustrates placement. Always take the header from the reference.
+
+For [Helm charts](../README.md#helm-charts), verify that Prettier skips
+templates and still checks the chart metadata and values. Preserve existing
+chart locations during synchronization.
 
 ### Package configuration
 
@@ -102,6 +109,10 @@ one workflow. Preserve existing checks and their failure behavior. For example,
 if a hook verifies release versions, keep that check and ensure either check can
 block the commit. Resolve overlapping globs and script name conflicts before
 enabling the hook.
+
+Check [production Docker builds](../README.md#production-docker-builds) for
+install steps that omit Husky but still run `prepare`. Flag incompatible builds
+before enabling the hook. Verify affected build paths after any change.
 
 Use the destination's package manager and installation policy. Review the
 lockfile for unexpected resolution changes. If installation requires the owner,
